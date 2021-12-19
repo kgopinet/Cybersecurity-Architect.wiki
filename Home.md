@@ -23,3 +23,5 @@ List out the security activities which are planned across the product / applicat
 **Only for Considerations:**
 The above Step-1 & Step-2 activities and deliverables are applicable for New product development, Existing product development, feature adaptation etc.
 also, these activities and deliverables are applicable for Application (Web, Mobile, API, Services) development area, Embedded device development, Cloud based solutions, IoT solutions etc...
+
+### **Will continue the content soon...**
