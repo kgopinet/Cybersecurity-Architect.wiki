@@ -1,4 +1,3 @@
-Welcome to the Cybersecurity-Architect wiki!
 **Purpose:**
 The purpose of the Wiki is to provide the details on the cybersecurity activities overview and these activities shall consider to incorporate across the product development life cycle.
 
