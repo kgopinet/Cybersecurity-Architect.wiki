@@ -7,4 +7,4 @@ The following are the few challenges on cybersecurity to achieve end to end secu
 2. Challenge to standardize and Simply the approaches to execute, implement and test the  security activities across the product development life cycles to achieve end to end security.
 
 **Solution:**
-Providing proper cybersecurity architecture best practices to simplify and standardize the approaches for execution, implement and test the product to achieve end to end security
+Providing proper cybersecurity architecture best practices to simplify and standardize the approaches for execution, implement and test the product to achieve end to end security.
