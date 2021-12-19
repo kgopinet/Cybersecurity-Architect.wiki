@@ -17,7 +17,7 @@ Identify required security activities across the product development life cycles
 
 **Step-2:**
 List out the security activities which are planned across the product / application development life cycles. The sample is mentioned below and these deliverables shall complete in the PDLC.
-![](https://user-images.githubusercontent.com/14260923/146669593-17cfc093-368b-48a9-ae5e-8f629629a899.png)
+![](https://user-images.githubusercontent.com/14260923/146670046-a7ce1d7d-49e6-405d-bea2-001bd6d6ec6c.png)
 
 **Only for Considerations:**
 The above Step-1 & Step-2 activities and deliverables are applicable for New product development, Existing product development, feature adaptation etc.
