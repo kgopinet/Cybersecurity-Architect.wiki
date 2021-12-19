@@ -16,3 +16,4 @@ Identify required security activities across the product development life cycles
 ![](https://user-images.githubusercontent.com/14260923/146667325-184b3226-f56e-40c7-b9c6-7d44adc94c05.png)
 
 **Step-2:**
+![](https://github.com/kgopinet/Cybersecurity-Architect/blob/main/Wiki-Images/activities_list.md)
