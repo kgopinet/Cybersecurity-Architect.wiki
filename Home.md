@@ -10,7 +10,10 @@ The following are the few challenges on cybersecurity to achieve end to end secu
 Providing proper cybersecurity architecture best practices to simplify and standardize the approaches for execution, implement and test the product to achieve end to end security.
 
 **Cybersecurity Activities overview and activities identification**
-
+**Step-1:**
 Identify required security activities across the product development life cycles phases. Below sample diagram is mentioned for reference:
 
 ![](https://user-images.githubusercontent.com/14260923/146667325-184b3226-f56e-40c7-b9c6-7d44adc94c05.png)
+
+**Step-2:**
+https://github.com/kgopinet/Cybersecurity-Architect/blob/main/Wiki-Images/deliverables_list.md
