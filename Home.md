@@ -11,9 +11,10 @@ Providing proper cybersecurity architecture best practices to simplify and stand
 
 **Cybersecurity Activities overview and activities identification**
 **Step-1:**
-Identify required security activities across the product development life cycles phases. Below sample diagram is mentioned for reference:
+Identify required security activities across the product development life cycles phases. Below sample diagram is mentioned for reference and these activities shall consider to execute the PDLC
 
 ![](https://user-images.githubusercontent.com/14260923/146667325-184b3226-f56e-40c7-b9c6-7d44adc94c05.png)
 
 **Step-2:**
+List out the security activities which are planned across the product / application development life cycles. The sample is mentioned below and these deliverables shall complete in the PDLC.
 ![](https://user-images.githubusercontent.com/14260923/146669593-17cfc093-368b-48a9-ae5e-8f629629a899.png)
